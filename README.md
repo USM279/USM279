@@ -1,92 +1,51 @@
-<h1 align="center">Hi there, I'm Obada FADI 👋</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Software Engineer | CRM & Automation Specialist | AI Developer</strong><br/>
-  Passionate about building full-stack apps, optimizing internal systems, and turning ideas into scalable products.
-</p>
+<a href="https://obadafadi.com"><img src="./assets/hero.svg" width="100%" alt="Obada Fadi, software engineer in Dubai"/></a>
 
-<p align="center">
-  <a href="mailto:obada.smaisem@gmail.com"><img src="https://img.shields.io/badge/email-obada.smaisem@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/obada-fadi"><img src="https://img.shields.io/badge/LinkedIn-Obada_Smaisem-blue?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/USM279"><img src="https://img.shields.io/badge/GitHub-USM279-black?style=for-the-badge&logo=github"/></a>
-  <a href="https://obadafadi.com"><img src="https://img.shields.io/badge/Portfolio-obadafadi.com-orange?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-</p>
+<a href="https://obadafadi.com"><img src="./assets/b-site.svg" width="32%" alt="Portfolio: obadafadi.com"/></a>
+<a href="https://linkedin.com/in/obada-fadi"><img src="./assets/b-in.svg" width="32%" alt="LinkedIn"/></a>
+<a href="mailto:obada.smaisem@gmail.com"><img src="./assets/b-mail.svg" width="32%" alt="Email"/></a>
 
----
+<img src="./assets/numbers.svg" width="100%" alt="40+ repositories, 98.1% eye-state accuracy, 34 of 34 right article first, 3 languages"/>
 
-## 💼 About Me
+<img src="./assets/h-grad.svg" width="100%" alt="Graduation project"/>
+<img src="./assets/grad.jpg" width="100%" alt="In-cabin driver monitoring: drowsiness alarm, passenger detection and trip summary on a phone"/>
+<img src="./assets/gradnums.svg" width="100%" alt="98.8% yawn accuracy, seat belt 63 to 90 percent, 159 of 159 matching phone decisions, 144 tests"/>
+<img src="./assets/arch.svg" width="100%" alt="Fast path on the device and slow path with a vision language model"/>
 
-- 🎓 **Software Engineering** , Sakarya University 
-- 🌍 Currently based in **UAE & KSA**
-- ⚙️ Experienced in **CRM systems**, **automation tools**, and **low-code platforms**
-- 🧠 AI Developer with hands-on projects in **Computer Vision** and **Deep Learning**
-- 🤝 Team leader with background in **sales strategy** and **technical consultancy**
+<img src="./assets/h-work.svg" width="100%" alt="Selected work"/>
 
----
+<a href="https://policy.obadafadi.com"><img src="./assets/policy.jpg" width="405" alt="AI Regulations Assistant"/></a>
+<a href="https://academy-demo.obada-smaisem-bc8.workers.dev"><img src="./assets/report.jpg" width="405" alt="Parent Report Assistant"/></a>
+<a href="https://www.takedgroup.com"><img src="./assets/taked.jpg" width="405" alt="Taked Businessmen Services"/></a>
+<a href="https://obadafadi.com"><img src="./assets/portfolio.jpg" width="405" alt="My portfolio"/></a>
 
-## 🚀 Tech Stack
+<img src="./assets/h-more.svg" width="100%" alt="Client and own products"/>
 
-### 💻 Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
+</div>
 
-### 🧱 Frameworks & Tools
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat&logo=next.js)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Bitrix24](https://img.shields.io/badge/Bitrix24-0099FF?style=flat&logo=bitrix24&logoColor=white)
+| Project | What I built | Stack |
+|:--|:--|:--|
+| **Atlas Driving Academy** | Marketing site and theory-exam platform for a Dutch driving school, with admin side and staging pipeline | React, TypeScript, Firebase |
+| **Academy management system** | Attendance, lesson hours, payments and balances per student | React, Supabase, Cloudflare |
+| [**SUUFI**](https://suufi.ae) | Modest fashion store in the UAE: web, finance tracking, social, ads, customer service | React, Firebase |
+| [**Kroonzorg**](https://kroon-zorg.nl) | Website for a Dutch youth care provider | React, GSAP, Lenis |
+| **Ibn al-Sham** | Trilingual website for a Syrian restaurant in the Netherlands | Web |
+| **Kinofedia** | Website for a creative marketing agency | Web |
+| [**Restaurant management**](https://github.com/USM279/Restaurant_managment) | Desktop app for customers, staff, menu and orders | Python, Tkinter, PostgreSQL |
+| **Library management** | REST API for books, authors and categories | Spring Boot, JPA |
 
-### 🧠 AI & Data
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
+<div align="center">
 
----
+<img src="./assets/h-path.svg" width="100%" alt="Since 2021"/>
+<img src="./assets/ledger.svg" width="100%" alt="ELEVATE since 2025, Taked since 2023, freelance since 2022, Future Educational Consultancy 2021 to 2023, Sakarya University since 2021"/>
 
-## 📌 Featured Projects
+<img src="./assets/h-stack.svg" width="100%" alt="Tools"/>
+<img src="./assets/tools.svg" width="100%" alt="TypeScript, JavaScript, Python, Java, C#, C++, SQL, React, Next.js, Vue, Node.js, Spring Boot, .NET, TensorFlow, OpenCV, Supabase, Firebase, PostgreSQL, Cloudflare, Vercel, Bitrix24"/>
 
-### 🔹 [Driver Drowsiness Detection](https://github.com/USM279/driver-drowsiness-detection)
-- CNN vs. VGG16-based AI system to detect drowsy drivers in real-time.
-- Achieved over **95% accuracy** with real-world validation.
-- Implemented complete evaluation pipeline (precision, recall, F1, confusion matrix).
+<img src="./assets/h-git.svg" width="100%" alt="Commits"/>
+<img src="https://raw.githubusercontent.com/USM279/USM279/output/snake.svg" width="100%" alt="Contribution graph"/>
 
-### 🔹 [Taked – Government Services Website](https://github.com/USM279/taked_web)
-- Built a responsive React + Vite platform for UAE government services.
-- Integrated EmailJS for direct communication.
-- Optimized for performance and mobile traffic.
+<a href="mailto:obada.smaisem@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Say hello: obada.smaisem@gmail.com"/></a>
 
-### 🔹 [Library Management System](https://github.com/USM279/LibraryManagement)
-- Spring Boot + JPA + RESTful APIs.
-- Modular architecture and optimized database queries.
-
-### 🔹 [Restaurant Management App](https://github.com/USM279/Restaurant_managment.git)
-- GUI with Tkinter + PostgreSQL.
-- Full CRUD operations with clean UI.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=USM279&show_icons=true&theme=react&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=USM279&theme=react&hide_border=true" width="48%" />
-</p>
-
----
-
-## 📬 Get in Touch
-
-- 📧 Email: [obada.smaisem@gmail.com](mailto:obada.smaisem@gmail.com)  
-- 🌐 Portfolio: [obadafadi.com](https://obadafadi.com)
-- 💼 LinkedIn: [linkedin.com/in/obada-smaisem](https://www.linkedin.com/in/obada-smaisem/)  
-- 💻 GitHub: [github.com/USM279](https://github.com/USM279)
-
----
-
-> *"Building software is not just about code — it's about solving real problems, improving lives, and creating impact."*
-
+</div>
