@@ -16,7 +16,7 @@
 
 ## 💼 About Me
 
-- 🎓 **Software Engineering ** , Sakarya University 
+- 🎓 **Software Engineering** , Sakarya University 
 - 🌍 Currently based in **UAE & KSA**
 - ⚙️ Experienced in **CRM systems**, **automation tools**, and **low-code platforms**
 - 🧠 AI Developer with hands-on projects in **Computer Vision** and **Deep Learning**
