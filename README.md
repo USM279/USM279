@@ -44,7 +44,10 @@
 <img src="./assets/tools.svg" width="100%" alt="TypeScript, JavaScript, Python, Java, C#, C++, SQL, React, Next.js, Vue, Node.js, Spring Boot, .NET, TensorFlow, OpenCV, Supabase, Firebase, PostgreSQL, Cloudflare, Vercel, Bitrix24"/>
 
 <img src="./assets/h-git.svg" width="100%" alt="Commits"/>
-<img src="https://raw.githubusercontent.com/USM279/USM279/output/snake.svg" width="100%" alt="Contribution graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USM279/USM279/output/snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/USM279/USM279/output/snake.svg" width="100%" alt="Contribution graph"/>
+</picture>
 
 <a href="mailto:obada.smaisem@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Say hello: obada.smaisem@gmail.com"/></a>
 
